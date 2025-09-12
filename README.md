@@ -29,7 +29,7 @@ patterns/
 ### Step 1: Download or Clone
 
 ```bash
-git clone <https://github.com/shivaapratim/BCA_FirstSem>
+git clone <https://github.com/shivaapratim/C_Programming>
 cd patterns
 ```
 
